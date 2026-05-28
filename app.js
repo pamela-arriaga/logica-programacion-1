@@ -10,9 +10,11 @@ if(numero1 === numero2 && numero2 === numero3){
     //creamos un arreglo con las variables de los números
     let numeros = [numero1, numero2, numero3];
     //spread (...) = hace una copia del arreglo original para utilizarla
-    //.sort((a, b) => a - b) donde recibe 2 parametros y los compara entre si y a - b 
-    let numMayor = [...numeros].sort((a, b) => b - a);  
-    let numMenor = [...numeros].sort((a, b) =>  a - b);
+    //.sort((a, b) => a - b) donde recibe 2 parametros y los compara entre si. 
+    // .sort() ordena el arreglo
+    //a y b compara los valores que ingresa el usuario
+    let numMayor = [...numeros].sort((a, b) => b - a);  //descendente
+    let numMenor = [...numeros].sort((a, b) =>  a - b); //ascendente
     //accede al valor del arreglo .join()
     console.log("Los numeros van de mayor a menor", numMayor.join(", "));
     console.log("Los numeros van de menor a mayor", numMenor.join(", "));
